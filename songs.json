@@ -484,8 +484,8 @@
     "source": "bandlab",
     "sourceUrl": "https://www.bandlab.com/realqwik/bodybag-in-a-zoo-02989396",
     "releaseDate": "2026-12-06",
-    "plays": 830,
-    "rapfamePlays": 799,
+    "plays": 831,
+    "rapfamePlays": 800,
     "rapfameScraped": true,
     "video": false,
     "visible": true
@@ -638,8 +638,8 @@
     "source": "rapfame",
     "sourceUrl": "https://rapfame.app/tracks/24399275",
     "releaseDate": "",
-    "plays": 273,
-    "rapfamePlays": 273,
+    "plays": 274,
+    "rapfamePlays": 274,
     "rapfameScraped": true,
     "visible": true
   },
@@ -655,8 +655,8 @@
     "source": "rapfame",
     "sourceUrl": "https://rapfame.app/tracks/24203881",
     "releaseDate": "",
-    "plays": 722,
-    "rapfamePlays": 722,
+    "plays": 725,
+    "rapfamePlays": 725,
     "rapfameScraped": true,
     "visible": true
   },
