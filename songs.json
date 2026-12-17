@@ -83,10 +83,10 @@
     "source": "bandlab",
     "sourceUrl": "https://www.bandlab.com/realqwik/this-that",
     "releaseDate": "2026-09-29",
-    "plays": 9066,
+    "plays": 9108,
     "altSourceUrl": "https://soundcloud.com/aaron2z/this-that",
     "altSource": "soundcloud",
-    "rapfamePlays": 619,
+    "rapfamePlays": 661,
     "rapfameScraped": true,
     "video": false,
     "visible": true
@@ -484,8 +484,8 @@
     "source": "bandlab",
     "sourceUrl": "https://www.bandlab.com/realqwik/bodybag-in-a-zoo-02989396",
     "releaseDate": "2026-12-06",
-    "plays": 831,
-    "rapfamePlays": 800,
+    "plays": 832,
+    "rapfamePlays": 801,
     "rapfameScraped": true,
     "video": false,
     "visible": true
@@ -627,6 +627,23 @@
     "visible": true
   },
   {
+    "id": "rf-24818265",
+    "title": "All I Am ",
+    "artist": "qwik",
+    "engine": "audio",
+    "audioUrl": "https://cdn-us.rapfa.me/tracks/1761260/b2d89a8b-ec64-4ca9-9573-a049c1356354.mp4",
+    "artwork": "https://cdn-us.rapfa.me/tracks/1761260/7367fff7-83f6-4a82-9a94-645b37a451e0.jpg",
+    "video": false,
+    "durationSec": 132,
+    "source": "rapfame",
+    "sourceUrl": "https://rapfame.app/tracks/24818265",
+    "releaseDate": "",
+    "plays": 31,
+    "rapfamePlays": 31,
+    "rapfameScraped": true,
+    "visible": true
+  },
+  {
     "id": "rf-24399275",
     "title": "On My Mind (lyric video)",
     "artist": "qwik",
@@ -655,8 +672,8 @@
     "source": "rapfame",
     "sourceUrl": "https://rapfame.app/tracks/24203881",
     "releaseDate": "",
-    "plays": 725,
-    "rapfamePlays": 725,
+    "plays": 727,
+    "rapfamePlays": 727,
     "rapfameScraped": true,
     "visible": true
   },
